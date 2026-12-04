@@ -1,0 +1,17 @@
+{
+  "name": "ai-for-librarians-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A warm, practical beginner manual for small public and school librarians handling AI questions, privacy, accessibility, and verification.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "build": "node tools/build-site.mjs",
+    "test": "node tools/build-site.mjs && node --test",
+    "verify": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

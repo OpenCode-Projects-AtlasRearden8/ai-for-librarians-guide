@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility for Flyers, Blurbs, and Web Pages | AI for Librarians</title>
+  <meta name="description" content="Plain language, flyer checks, useful alt text, contrast, and a five-minute accessibility pass.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="site-name"><a href="../index.html">AI for Librarians</a></p>
+      <nav aria-label="Guide chapters">
+        <ul class="nav-list">
+          <li><a href="../docs/01-plain-english-ai.html">Plain-English AI</a></li>
+          <li><a href="../docs/02-patron-privacy.html">Patron privacy</a></li>
+          <li><a href="../docs/03-policy-review.html">Policy review</a></li>
+          <li><a href="../docs/04-accessibility.html" aria-current="page">Accessibility</a></li>
+          <li><a href="../docs/05-verification-habits.html">Verification habits</a></li>
+          <li><a href="../docs/06-desk-scripts.html">Desk scripts</a></li>
+          <li><a href="../docs/07-program-planning-worksheet.html">Program worksheet</a></li>
+          <li><a href="../docs/08-staff-ai-checklist.html">Staff checklist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+<article class="chapter">
+<h1 id="accessibility-for-flyers-blurbs-and-web-pages">Accessibility for Flyers, Blurbs, and Web Pages</h1>
+<p><em>Part of the AI for Librarians guide. Accessibility is not a separate project. It is part of doing the work well.</em></p>
+<p>A program flyer that looks lovely but cannot be read by a screen reader excludes the people it was meant to invite. A collection blurb that uses three metaphors and a font size of nine is harder than it needs to be. The good news is that accessibility improves the work for everyone, and most of the fixes take minutes.</p>
+<p>This chapter covers the practical checks for the things small libraries make most often: flyers, program handouts, catalog blurbs, social posts, and simple web pages. It also covers where AI can help and where it quietly gets accessibility wrong.</p>
+<h2 id="start-with-plain-language">Start with plain language</h2>
+<p>Plain language is the highest-leverage accessibility choice. It helps people with cognitive disabilities, people reading in a second language, people in a hurry, and people using screen readers.</p>
+<p>A few habits:</p>
+<ul>
+<li>Use short sentences. One idea per sentence.</li>
+<li>Prefer everyday words. &quot;Help&quot; beats &quot;facilitate.&quot; &quot;Use&quot; beats &quot;utilize.&quot;</li>
+<li>Put the most important information first: what, when, where, who, and how to ask for help.</li>
+<li>Write instructions in order. Number the steps.</li>
+<li>Avoid all caps for long text. It is harder to read and screen readers may spell it out.</li>
+<li>Expand acronyms the first time: &quot;assistive listening device (ALD).&quot;</li>
+<li>Say &quot;people with disabilities,&quot; not &quot;the disabled.&quot; Person-first or identity-first is a personal choice; when unsure, ask.</li>
+</ul>
+<h3 id="a-plain-language-before-and-after">A plain-language before and after</h3>
+<p><strong>Before:</strong></p>
+<blockquote><p>In order to facilitate maximal community participation in our forthcoming informational session, prospective attendees are requested to communicate any requisite accommodations to library personnel in advance of the event.</p></blockquote>
+<p><strong>After:</strong></p>
+<blockquote><p>Want to come to the information session? Tell us by [DATE] if you need an accommodation, such as a sign language interpreter, captioning, or a large-print handout. Call [PHONE] or email [EMAIL].</p></blockquote>
+<p>The second version is clearer, warmer, and easier to translate. It also tells people exactly what to do.</p>
+<h2 id="flyer-and-handout-checklist">Flyer and handout checklist</h2>
+<p>Print this list and keep it near the design computer.</p>
+<ul>
+<li>[ ] Body text is at least 12 point; 14 point or larger is better for older adults.</li>
+<li>[ ] The font is simple and readable. Avoid thin scripts and all-caps paragraphs.</li>
+<li>[ ] Contrast between text and background is strong. Dark text on a light background is the safest choice.</li>
+<li>[ ] Information is not conveyed by color alone. If a session is &quot;full,&quot; write &quot;Full,&quot; not just a red dot.</li>
+<li>[ ] Headings are real headings, not just bold or larger text, in digital documents.</li>
+<li>[ ] Images have alt text in digital versions, or a short description next to the image in print.</li>
+<li>[ ] The flyer says how to request an accommodation, with a contact method and a deadline.</li>
+<li>[ ] The event location is described: room number, elevator access, parking, and transit if relevant.</li>
+<li>[ ] QR codes have a short written URL beside them, so someone without a phone can still find the page.</li>
+<li>[ ] The file is tagged for accessibility if you export to PDF.</li>
+</ul>
+<h3 id="contrast-in-plain-terms">Contrast in plain terms</h3>
+<p>Contrast is how much the text stands out from the background. Light gray text on white looks elegant on a designer's monitor and disappears on a phone in sunlight. Use dark text on light backgrounds for body copy. If you must use light text, put it on a dark, solid color, not a photo.</p>
+<p>You do not need a design degree. Many word processors and free contrast checkers will tell you whether a pair passes. A simple rule: if you have to squint, it fails.</p>
+<h2 id="alt-text-that-actually-helps">Alt text that actually helps</h2>
+<p>Alt text is a short description of an image for someone who cannot see it. It is not a caption and it is not a keyword list.</p>
+<p><strong>Bad alt text:</strong> &quot;image&quot; or &quot;flyer&quot; or &quot;books.&quot;</p>
+<p><strong>Better alt text:</strong> &quot;A stack of picture books on a wooden table beside a paper sign that reads 'Story Time, Saturday 10 a.m.'&quot;</p>
+<p><strong>For a decorative image:</strong> use empty alt text so the screen reader skips it. A decorative swoosh does not need a description.</p>
+<p><strong>For a complex chart:</strong> give a one-sentence summary and point to a longer description or data table.</p>
+<p>AI can draft alt text, but check it. Tools often describe what is literally in the image and miss the point, or invent details. For a flyer, the important thing may be the event name and date, not the color of the border. Read the draft out loud and ask: would this help someone understand the image's role?</p>
+<h2 id="catalog-and-collection-blurbs">Catalog and collection blurbs</h2>
+<p>A collection blurb has to work in a small space, often next to a cover image and a &quot;place hold&quot; button.</p>
+<ul>
+<li>Lead with what the book is and who it is for.</li>
+<li>Keep sentences short and the tone warm.</li>
+<li>Avoid spoilers and vague praise (&quot;a tour de force&quot;) in favor of concrete description.</li>
+<li>Include format and accessibility notes where your catalog supports them: large print, audiobook, braille, described video.</li>
+<li>Use sentence case for titles and headings unless your catalog style says otherwise.</li>
+<li>Do not rely on color or cover art to convey genre or reading level.</li>
+</ul>
+<p>If you use AI to draft a blurb, give it the book's real description and a word limit, then edit for accuracy. AI is good at trimming and rephrasing. It is bad at knowing whether a book is appropriate for a given age group. That is your call.</p>
+<h2 id="social-posts-and-email">Social posts and email</h2>
+<p>The same rules apply with a few extras.</p>
+<ul>
+<li>Write the important information in the post text, not only inside the image.</li>
+<li>Put the event date and time in plain text so it can be copied and read aloud.</li>
+<li>Use camel case for hashtags: #LibraryProgram, not #libraryprogram, so screen readers can parse the words.</li>
+<li>Add alt text to images using the platform's alt-text field when available.</li>
+<li>Do not use emoji as the only way to convey meaning.</li>
+<li>Keep link text descriptive: &quot;Sign up for the seed swap,&quot; not &quot;click here.&quot;</li>
+</ul>
+<h2 id="web-pages-and-the-library-site">Web pages and the library site</h2>
+<p>If you maintain even a small library page, these choices matter.</p>
+<ul>
+<li>Use one main heading per page and a logical order of headings.</li>
+<li>Make link text say where it goes.</li>
+<li>Keep navigation consistent from page to page.</li>
+<li>Make sure the page works with a keyboard alone: Tab moves forward, Shift+Tab moves back, and focus is visible.</li>
+<li>Add a &quot;skip to main content&quot; link at the top.</li>
+<li>Use real buttons and links, not clickable divs.</li>
+<li>Give forms visible labels, not just placeholder text.</li>
+<li>Caption videos and provide transcripts for audio.</li>
+<li>Do not set text in images of text. Use real text.</li>
+<li>Test at 200% zoom. Content should reflow, not disappear.</li>
+</ul>
+<p>The static site that accompanies this guide is built with these habits: semantic headings, a skip link, visible focus, high contrast, and print styles. You can view its source as a starting point for your own pages.</p>
+<h2 id="where-ai-helps-and-where-it-hurts">Where AI helps and where it hurts</h2>
+<p>AI can be a useful accessibility assistant if you keep it on a short leash.</p>
+<p><strong>Good uses:</strong></p>
+<ul>
+<li>Rewriting a dense paragraph at a lower reading level, then checking it.</li>
+<li>Suggesting a simpler word for a jargon term.</li>
+<li>Drafting alt text that you review against the image.</li>
+<li>Generating a checklist of accommodations to consider.</li>
+<li>Converting a bulleted list into a clear numbered sequence.</li>
+</ul>
+<p><strong>Risky uses:</strong></p>
+<ul>
+<li>Trusting AI alt text without looking at the image.</li>
+<li>Asking AI to &quot;make it accessible&quot; without checking the result.</li>
+<li>Using AI to generate a PDF layout that loses headings and reading order.</li>
+<li>Letting AI choose colors without checking contrast.</li>
+<li>Assuming an AI transcript is accurate for names, accents, or technical terms.</li>
+</ul>
+<p>The pattern is the same as everywhere else in this guide: the tool drafts, the human checks. For a broader review routine, see <a href="05-verification-habits.html">Verification habits for busy staff</a>.</p>
+<h2 id="a-five-minute-accessibility-pass">A five-minute accessibility pass</h2>
+<p>Before you publish or print, do these five things:</p>
+<ol>
+<li><strong>Read it out loud.</strong> Awkward sentences and missing words show up fast.</li>
+<li><strong>Zoom to 200%</strong> on a screen. Does the layout hold?</li>
+<li><strong>Tab through it</strong> if it is digital. Can you reach everything?</li>
+<li><strong>Check the contrast</strong> of text against background.</li>
+<li><strong>Ask the accommodation question:</strong> does this tell people how to ask for help?</li>
+</ol>
+<p>Five minutes will not catch everything, but it catches most of the problems that reach the public.</p>
+<h2 id="your-takeaway">Your takeaway</h2>
+<p>Accessibility is a set of small, repeatable choices, not a specialist certification. Plain language, strong contrast, real headings, useful alt text, and a clear accommodation line will make your flyers and pages better for everyone who walks through the door.</p>
+<p><strong>Try this today:</strong> take your most recent flyer and add one line: &quot;Need an accommodation? Contact [NAME] at [PHONE/EMAIL] by [DATE].&quot; Then check the body text size. That is a real improvement, today.</p>
+<p>Next: <a href="05-verification-habits.html">Verification habits for busy staff</a>.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>AI for Librarians is an open guide from Asdale Dynamics, LLC. Licensed under the <a href="../../LICENSE">MIT License</a>.</p>
+      <p>Built for offline use. No accounts, no tracking, no patron data.</p>
+    </div>
+  </footer>
+</body>
+</html>
